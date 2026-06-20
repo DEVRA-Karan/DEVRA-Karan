@@ -1,5 +1,9 @@
 # Hi, I'm Karan Singh 👋
 
+
+<img width="815" height="408" alt="Screenshot 2026-06-20 131447" src="https://github.com/user-attachments/assets/8ac52004-24bd-4070-819b-80715fe6ff8f" />
+
+
 ## Data Science & AI Enthusiast
 
 ### About Me
