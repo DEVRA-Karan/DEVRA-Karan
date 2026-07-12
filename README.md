@@ -23,7 +23,7 @@
 ### Projects
 - AI Business Analyst
 - Recommendation System
-- Customer Churn Prediction (Coming Soon)
+- Enterprise-Customer-Intelligence-Platform-ECIP (Coming Soon)
 
 ### Currently Learning
 - Data Science
