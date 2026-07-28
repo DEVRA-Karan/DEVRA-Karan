@@ -24,8 +24,8 @@
 - 📊 Coders of Delhi
 - 📈 Coders of Bangalore
 - 🧠 AI Business Analyst
-- 🏢 Enterprise-Customer-Intelligence-Platform-ECIP
-- 🏦 AI Fraud Detection & Financial Intelligence Platform (coming soon)
+- 🏢 Enterprise-Customer-Intelligence-Platform (ECIP)
+- 🏦 Enterprise AI Fraud Detection & Financial Intelligence Platform (EAFIP) (coming soon)
 
 ### Currently Learning
 - Data Science
