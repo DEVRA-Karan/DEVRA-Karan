@@ -21,9 +21,11 @@
 - Git & GitHub
 
 ### Projects
-- AI Business Analyst
-- Recommendation System
-- Enterprise-Customer-Intelligence-Platform-ECIP (Coming Soon)
+- 📊 Coders of Delhi
+- 📈 Coders of Bangalore
+- 🧠 AI Business Analyst
+- 🏢 Enterprise-Customer-Intelligence-Platform-ECIP
+- 🏦 AI Fraud Detection & Financial Intelligence Platform (coming soon)
 
 ### Currently Learning
 - Data Science
